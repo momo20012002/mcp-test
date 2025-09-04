@@ -1,0 +1,15 @@
+{
+  "name": "mcp-test",
+  "version": "1.0.0",
+  "description": "测试 Model Context Protocol (MCP) 的项目",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "test"
+  ],
+  "author": "momo20012002",
+  "license": "MIT"
+}
